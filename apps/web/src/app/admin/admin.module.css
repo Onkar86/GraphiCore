@@ -1,0 +1,82 @@
+/* Admin shared CSS */
+.statsGrid {
+  display:               grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:                   1.25rem;
+}
+@media (max-width: 768px) { .statsGrid { grid-template-columns: repeat(2, 1fr); } }
+
+.statCard  { display: flex; flex-direction: column; gap: 0.35rem; }
+.statTop   { display: flex; align-items: center; justify-content: space-between; }
+.statIcon  { font-size: 1.5rem; }
+.statValue { font-family: var(--font-heading); font-size: 2rem; font-weight: 800; }
+.statLabel { font-weight: 600; font-size: 0.9rem; }
+.statSub   { font-size: 0.78rem; color: var(--color-text-dim); }
+
+/* Quick nav */
+.navGrid {
+  display:               grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:                   1rem;
+}
+@media (max-width: 640px) { .navGrid { grid-template-columns: 1fr; } }
+
+.navCard   { display: flex; align-items: center; gap: 1rem; cursor: pointer; }
+.navIcon   { font-size: 2rem; flex-shrink: 0; }
+.navTitle  { font-weight: 700; }
+.navDesc   { font-size: 0.8rem; color: var(--color-text-muted); margin-top: 0.15rem; }
+.navArrow  { margin-left: auto; font-size: 1.2rem; color: var(--color-text-dim); }
+
+/* Shared table */
+.table {
+  background:    var(--color-surface);
+  border:        1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow:      hidden;
+}
+.tableHeader {
+  display:         grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  padding:         0.75rem 1.25rem;
+  background:      var(--color-surface-2);
+  font-size:       0.8rem;
+  font-weight:     600;
+  color:           var(--color-text-muted);
+  text-transform:  uppercase;
+  letter-spacing:  0.04em;
+}
+.tableRow {
+  display:         grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  padding:         0.9rem 1.25rem;
+  border-top:      1px solid var(--color-border);
+  align-items:     center;
+  font-size:       0.875rem;
+  transition:      background var(--transition);
+}
+.tableRow:hover { background: var(--color-surface-2); }
+.tableActions { display: flex; gap: 0.4rem; }
+.productTitle { font-weight: 600; }
+
+/* Filters */
+.filterTabs { display: flex; gap: 0.4rem; margin-bottom: 1.5rem; }
+.filterTabBtn {
+  padding:       0.45rem 1rem;
+  border-radius: var(--radius-md);
+  font-size:     0.875rem;
+  font-weight:   500;
+  background:    var(--color-surface);
+  border:        1px solid var(--color-border);
+  color:         var(--color-text-muted);
+  transition:    all var(--transition);
+}
+.filterTabBtn:hover { border-color: var(--color-primary); color: var(--color-text); }
+.filterTabActive { background: var(--color-primary-dim); border-color: var(--color-primary); color: var(--color-primary); font-weight: 600; }
+
+.searchBar { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+
+.empty { text-align: center; padding: 3rem; color: var(--color-text-muted); }
+
+.msg { padding: 0.75rem 1rem; border-radius: var(--radius-md); font-size: 0.875rem; margin-bottom: 1.25rem; }
+.msgSuccess { background: rgba(34,197,94,0.1); color: var(--color-success); border: 1px solid rgba(34,197,94,0.25); }
+.msgError   { background: rgba(239,68,68,0.1); color: var(--color-danger);  border: 1px solid rgba(239,68,68,0.25); }

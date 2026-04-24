@@ -1,0 +1,88 @@
+/* Shared auth page styles */
+.authPage {
+  min-height:      100vh;
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  padding:         2rem 1rem;
+  position:        relative;
+  overflow:        hidden;
+}
+
+/* Subtle background gradient glow */
+.glow {
+  position:      absolute;
+  top:           -20%;
+  left:          50%;
+  transform:     translateX(-50%);
+  width:         600px;
+  height:        600px;
+  border-radius: 50%;
+  background:    radial-gradient(circle, rgba(99,102,241,0.12) 0%, transparent 70%);
+  pointer-events:none;
+}
+
+.authCard {
+  width:      100%;
+  max-width:  440px;
+  padding:    2.5rem;
+}
+
+.authHeader {
+  text-align:    center;
+  margin-bottom: 2rem;
+}
+.brandLink { display: inline-block; margin-bottom: 1.5rem; }
+.authTitle {
+  font-size:   1.75rem;
+  font-weight: 800;
+  margin-bottom: 0.35rem;
+}
+.authSub { color: var(--color-text-muted); font-size: 0.95rem; }
+
+.authForm { display: flex; flex-direction: column; gap: 1.15rem; }
+
+.errorBanner {
+  background:    rgba(239,68,68,0.12);
+  border:        1px solid rgba(239,68,68,0.3);
+  border-radius: var(--radius-md);
+  padding:       0.75rem 1rem;
+  color:         var(--color-danger);
+  font-size:     0.875rem;
+  margin-bottom: 1rem;
+  text-align:    center;
+}
+
+.authFooter {
+  text-align:  center;
+  margin-top:  1.5rem;
+  font-size:   0.875rem;
+  color:       var(--color-text-muted);
+}
+.authLink { color: var(--color-primary); font-weight: 600; }
+.authLink:hover { text-decoration: underline; }
+
+/* Role Toggle */
+.roleToggle {
+  display:       grid;
+  grid-template-columns: 1fr 1fr;
+  gap:           0.5rem;
+  margin-bottom: 1.25rem;
+}
+.roleBtn {
+  padding:       0.65rem;
+  border-radius: var(--radius-md);
+  background:    var(--color-surface-2);
+  border:        1px solid var(--color-border);
+  color:         var(--color-text-muted);
+  font-size:     0.875rem;
+  font-weight:   500;
+  transition:    all var(--transition);
+}
+.roleBtn:hover { border-color: var(--color-primary); color: var(--color-text); }
+.roleActive {
+  background:   var(--color-primary-dim);
+  border-color: var(--color-primary);
+  color:        var(--color-primary);
+  font-weight:  600;
+}

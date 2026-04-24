@@ -1,0 +1,36 @@
+.card { display: flex; flex-direction: column; text-decoration: none; }
+
+.thumb {
+  position:       relative;
+  padding-bottom: 65%;
+  background:     var(--color-surface-2);
+  overflow:       hidden;
+}
+.placeholder {
+  position:        absolute;
+  inset:           0;
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  font-size:       3rem;
+}
+
+.typeBadge {
+  position:      absolute;
+  top:           0.6rem;
+  left:          0.6rem;
+  text-transform:capitalize;
+}
+
+.card-body { display: flex; flex-direction: column; gap: 0.4rem; padding: 0.9rem; }
+.designer  { font-size: 0.78rem; color: var(--color-text-muted); }
+.title     { font-size: 0.95rem; font-weight: 600; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+.stars { display: flex; align-items: center; gap: 0.15rem; margin-top: 0.2rem; font-size: 0.85rem; }
+.ratingText { font-size: 0.75rem; color: var(--color-text-muted); margin-left: 0.25rem; }
+
+.footer { display: flex; align-items: center; justify-content: space-between; margin-top: 0.5rem; }
+.price  { display: flex; align-items: center; gap: 0.4rem; }
+.originalPrice { font-size: 0.8rem; color: var(--color-text-dim); text-decoration: line-through; }
+.currentPrice  { font-size: 1.05rem; font-weight: 700; color: var(--color-text); }
+.delivery      { font-size: 0.75rem; color: var(--color-text-muted); }

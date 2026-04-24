@@ -1,0 +1,49 @@
+.pageHeader {
+  display:         flex;
+  align-items:     flex-start;
+  justify-content: space-between;
+  gap:             1rem;
+  flex-wrap:       wrap;
+  margin-bottom:   1.5rem;
+}
+.searchForm {
+  display:   flex;
+  gap:       0.5rem;
+  flex-wrap: nowrap;
+}
+.searchInput { min-width: 220px; }
+
+.filterBar {
+  display:         flex;
+  align-items:     center;
+  justify-content: space-between;
+  gap:             1rem;
+  flex-wrap:       wrap;
+  margin-bottom:   2rem;
+  padding:         1rem;
+  background:      var(--color-surface);
+  border:          1px solid var(--color-border);
+  border-radius:   var(--radius-lg);
+}
+.typeFilter { display: flex; gap: 0.4rem; }
+.filterBtn {
+  padding:       0.4rem 0.9rem;
+  border-radius: var(--radius-md);
+  font-size:     0.875rem;
+  color:         var(--color-text-muted);
+  transition:    all var(--transition);
+}
+.filterBtn:hover { background: var(--color-surface-2); color: var(--color-text); }
+.filterActive { background: var(--color-primary-dim); color: var(--color-primary); font-weight: 600; }
+.sortSelect { width: auto; padding: 0.4rem 0.75rem; font-size: 0.875rem; }
+
+.empty { text-align: center; padding: 4rem; color: var(--color-text-muted); }
+
+.pagination {
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  gap:             1rem;
+  margin-top:      3rem;
+}
+.pageInfo { font-size: 0.875rem; color: var(--color-text-muted); }

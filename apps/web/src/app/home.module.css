@@ -1,0 +1,125 @@
+/* Home page styles */
+.hero {
+  position:        relative;
+  padding:         6rem 0 5rem;
+  overflow:        hidden;
+}
+.heroBg {
+  position:        absolute;
+  inset:           0;
+  background:      radial-gradient(ellipse 80% 60% at 50% 0%, rgba(99,102,241,0.15) 0%, transparent 70%);
+  pointer-events:  none;
+}
+.heroBadge {
+  display:       inline-block;
+  background:    var(--color-primary-dim);
+  color:         var(--color-primary);
+  border:        1px solid rgba(99,102,241,0.3);
+  border-radius: var(--radius-full);
+  padding:       0.35rem 1rem;
+  font-size:     0.8rem;
+  font-weight:   600;
+  margin-bottom: 1.5rem;
+  letter-spacing:0.03em;
+}
+.heroTitle {
+  font-size:   clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 1.25rem;
+  max-width:   800px;
+  margin-left: auto; margin-right: auto;
+}
+.heroSub {
+  font-size:   1.1rem;
+  color:       var(--color-text-muted);
+  max-width:   600px;
+  margin:      0 auto 2.5rem;
+  line-height: 1.7;
+}
+.heroCTA {
+  display:         flex;
+  gap:             1rem;
+  justify-content: center;
+  flex-wrap:       wrap;
+}
+
+/* Stats */
+.statsSection {
+  padding:    2rem 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+.statsGrid {
+  display:               grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:                   1rem;
+}
+@media (max-width: 640px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+}
+.statCard {
+  display:         flex;
+  flex-direction:  column;
+  align-items:     center;
+  gap:             0.25rem;
+  padding:         1.25rem;
+}
+.statValue {
+  font-family: var(--font-heading);
+  font-size:   2rem;
+  font-weight: 800;
+  background:  linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.statLabel { font-size: 0.875rem; color: var(--color-text-muted); }
+
+/* Categories */
+.catGrid {
+  display:               grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap:                   1rem;
+}
+.catCard {
+  display:         flex;
+  flex-direction:  column;
+  align-items:     center;
+  gap:             0.6rem;
+  padding:         1.5rem 1rem;
+  text-align:      center;
+  text-decoration: none;
+  cursor:          pointer;
+}
+.catIcon { font-size: 2rem; }
+.catName { font-size: 0.875rem; font-weight: 600; color: var(--color-text-muted); }
+.catCard:hover .catName { color: var(--color-text); }
+
+/* How it works */
+.howSection { background: var(--color-surface); }
+.stepsGrid {
+  display:               grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:                   2rem;
+  margin-top:            1rem;
+}
+@media (max-width: 640px) { .stepsGrid { grid-template-columns: 1fr; } }
+.stepCard { padding: 2rem; }
+.stepNum {
+  font-family: var(--font-heading);
+  font-size:   3rem;
+  font-weight: 800;
+  color:       var(--color-primary-dim);
+  display:     block;
+  margin-bottom: 1rem;
+}
+.stepTitle { margin-bottom: 0.5rem; }
+.stepDesc  { color: var(--color-text-muted); font-size: 0.9rem; line-height: 1.6; }
+
+/* CTA Banner */
+.ctaBanner {
+  padding:    4rem 0;
+  background: linear-gradient(135deg, rgba(99,102,241,0.1), rgba(167,139,250,0.05));
+  border-top: 1px solid var(--color-border);
+}

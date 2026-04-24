@@ -1,0 +1,90 @@
+.navbar {
+  position:   fixed;
+  top:        0; left: 0; right: 0;
+  height:     var(--navbar-h);
+  z-index:    100;
+  background: rgba(10,10,15,0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size:   1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.navLinks { display: flex; align-items: center; gap: 0.25rem; }
+.navLink {
+  padding:       0.4rem 0.85rem;
+  border-radius: var(--radius-md);
+  font-size:     0.9rem;
+  color:         var(--color-text-muted);
+  transition:    color var(--transition), background var(--transition);
+}
+.navLink:hover { color: var(--color-text); background: var(--color-surface); }
+
+/* User menu */
+.userMenu { position: relative; }
+.userBtn {
+  display:       flex;
+  align-items:   center;
+  gap:           0.5rem;
+  background:    var(--color-surface);
+  border:        1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding:       0.3rem 0.8rem 0.3rem 0.3rem;
+  color:         var(--color-text);
+  font-size:     0.9rem;
+  font-weight:   500;
+  transition:    border-color var(--transition);
+}
+.userBtn:hover { border-color: var(--color-primary); }
+
+.avatar {
+  width:           2rem; height: 2rem;
+  border-radius:   50%;
+  background:      linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  font-size:       0.85rem;
+  font-weight:     700;
+  overflow:        hidden;
+  flex-shrink:     0;
+}
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.chevron { font-size: 0.75rem; color: var(--color-text-dim); }
+
+/* Dropdown */
+.dropdown {
+  position:      absolute;
+  top:           calc(100% + 0.5rem);
+  right:         0;
+  background:    var(--color-surface);
+  border:        1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  min-width:     180px;
+  box-shadow:    var(--shadow-md);
+  overflow:      hidden;
+  animation:     fadeDown 0.15s ease;
+}
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.dropdownItem {
+  display:    block;
+  width:      100%;
+  padding:    0.7rem 1rem;
+  font-size:  0.875rem;
+  text-align: left;
+  color:      var(--color-text-muted);
+  background: none;
+  border:     none;
+  transition: background var(--transition), color var(--transition);
+}
+.dropdownItem:hover { background: var(--color-surface-2); color: var(--color-text); }
+.divider { border: none; border-top: 1px solid var(--color-border); margin: 0.25rem 0; }
